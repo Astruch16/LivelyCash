@@ -29,9 +29,9 @@ type Stat = {
 const stats: Stat[] = [
   {
     icon: BoxIcon,
-    display: "11",
+    display: "12",
     label: "ATMs deployed",
-    countTo: 11,
+    countTo: 12,
   },
   {
     icon: UsersIcon,

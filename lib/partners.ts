@@ -20,5 +20,6 @@ export const partners: Partner[] = [
   { name: "Unsworth Market", city: "Chilliwack" },
   { name: "Vape Escape", city: "Abbotsford" },
   { name: "Ledgeview Golf Course", city: "Abbotsford" },
+  { name: "Sqewqel Gas Bar", city: "Agassiz" },
   { name: "Super Puffs Vapes", city: "Chilliwack" },
 ];
